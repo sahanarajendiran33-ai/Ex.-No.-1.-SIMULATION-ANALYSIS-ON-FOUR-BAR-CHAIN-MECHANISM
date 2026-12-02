@@ -1,6 +1,6 @@
 # Ex. No.  - SIMULATION ANALYSIS ON FOUR BAR CHAIN MECHANISM
 
-## DATE: 
+## DATE: 02-12-2026
 
 ## AIM:
 
@@ -26,15 +26,15 @@
 ###   4. With D as centre, CD = 60 mm draw another arc 
 ###   5. Join BC and DC 
 
-#the experiment is done using virtual labs
+# the experiment is done using virtual labs
 
 ## Output:
 <img width="835" height="461" alt="image" src="https://github.com/user-attachments/assets/cf206558-28da-46bb-bf29-8125ef07a04d" />
 <img width="835" height="512" alt="image" src="https://github.com/user-attachments/assets/bbc75704-48e7-40be-948b-77c130824451" />
 
 
-### Name:
-### Register Number: 
+### Name: sahana R
+### Register Number: 26019106
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
